@@ -38,10 +38,10 @@ Attack success rate (lower means a more robust model):
 A GPU is recommended (Google Colab or Kaggle).
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone  https://github.com/RahmaDawy/evolutionary-adversarial-robustness.git
+cd evolutionary-adversarial-robustness
 pip install torch torchvision deap numpy pandas matplotlib jupyter
-jupyter notebook Project_ML.ipynb
+jupyter notebook notebook.ipynb
 ```
 
 Run all cells. Fashion-MNIST downloads automatically. Set `QUICK_TEST = True` in the config cell for a short check run. Tables and figures are saved to `results/`.
@@ -49,7 +49,7 @@ Run all cells. Fashion-MNIST downloads automatically. Set `QUICK_TEST = True` in
 ## Repository layout
 
 ```
-├── Project_ML.ipynb    # full pipeline
+├── notebook.ipynb    # full pipeline
 ├── DOCUMENTATION.md    # design, experiments, analysis, limitations
 ├── README.md
 └── results/            # figures and CSV tables
